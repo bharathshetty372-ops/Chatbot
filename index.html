@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kannada Cinema Legacy Chatbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* All your existing @keyframes and custom styles go here */
+      @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      .animate-fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+      @keyframes pulse-custom { 0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7); } 50% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(251, 191, 36, 0); } }
+      .animate-pulse-custom { animation: pulse-custom 2s infinite; }
+      @keyframes slideInUp { from { opacity: 0; transform: translateY(100%) scale(0.9); } to { opacity: 1; transform: translateY(0) scale(1); } }
+      .animate-slide-in-up { animation: slideInUp 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; }
+      @keyframes slideOutDown { from { opacity: 1; transform: translateY(0) scale(1); } to { opacity: 0; transform: translateY(100%) scale(0.9); } }
+      .animate-slide-out-down { animation: slideOutDown 0.3s cubic-bezier(0.55, 0.085, 0.68, 0.53) forwards; }
+      @keyframes scaleIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+      .animate-scale-in { animation: scaleIn 0.5s ease-out forwards; }
+      @keyframes shimmer { 0% { background-position: -500px 0; } 100% { background-position: 500px 0; } }
+      .animate-shimmer { background: linear-gradient(to right, #f6e05e 20%, #ecc94b 40%, #f6e05e 60%); background-size: 1000px 100%; color: transparent; -webkit-background-clip: text; background-clip: text; animation: shimmer 4s infinite linear; }
+      audio::-webkit-media-controls-panel { background-color: #4a5568; }
+      audio::-webkit-media-controls-play-button, audio::-webkit-media-controls-pause-button { background-color: #f59e0b; border-radius: 50%; }
+      audio::-webkit-media-controls-current-time-display, audio::-webkit-media-controls-time-remaining-display { color: #edf2f7; }
+      audio::-webkit-media-controls-timeline { background-color: #718096; border-radius: 25px; }
+    </style>
+  </head>
+  <body class="bg-gray-100 dark:bg-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
